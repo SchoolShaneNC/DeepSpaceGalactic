@@ -2,6 +2,7 @@ using System;
 using System.Text;
 using System.Threading.Tasks;
 using DSG_Library;
+using Windows.Storage;
 using Windows.System;
 using Windows.UI.Core;
 using Windows.UI.Xaml;
@@ -17,6 +18,8 @@ namespace DeepSpaceGalactic
 
         public MainPage()
         {
+            //if every wanted to clear local data for high scores before reset option is added
+           // ApplicationData.Current.ClearAsync().AsTask().Wait();
             InitializeComponent();
 
             gameSession = new GameSession();
